@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 350" width="100%" height="100%">
+  <rect width="600" height="350" rx="16" fill="#121212"/>
+  <!-- Decorative E-Commerce UI Graphics -->
+  <rect x="40" y="40" width="520" height="270" rx="12" fill="#1e1e1e" stroke="#333" stroke-width="2"/>
+  <!-- Top Bar -->
+  <rect x="40" y="40" width="520" height="40" rx="12" fill="#282828"/>
+  <circle cx="70" cy="60" r="6" fill="#ff5f56"/>
+  <circle cx="90" cy="60" r="6" fill="#ffbd2e"/>
+  <circle cx="110" cy="60" r="6" fill="#27c93f"/>
+  <rect x="140" y="50" width="240" height="20" rx="6" fill="#181818"/>
+  <text x="150" y="64" font-family="monospace" font-size="12" fill="#888">https://ecommerce-store.dev/cart</text>
+  
+  <!-- Products Grid Illustration -->
+  <rect x="70" y="100" width="130" height="120" rx="8" fill="#2a2a2a"/>
+  <circle cx="135" cy="145" r="28" fill="#ff3b30" opacity="0.8"/>
+  <rect x="85" y="185" width="100" height="8" rx="4" fill="#555"/>
+  <rect x="85" y="200" width="60" height="8" rx="4" fill="#ff3b30"/>
+  
+  <rect x="235" y="100" width="130" height="120" rx="8" fill="#2a2a2a"/>
+  <rect x="270" y="125" width="60" height="40" rx="6" fill="#007aff" opacity="0.8"/>
+  <rect x="250" y="185" width="100" height="8" rx="4" fill="#555"/>
+  <rect x="250" y="200" width="60" height="8" rx="4" fill="#007aff"/>
+
+  <rect x="400" y="100" width="130" height="185" rx="8" fill="#252525" stroke="#ff3b30" stroke-width="1.5"/>
+  <text x="415" y="125" font-family="sans-serif" font-weight="bold" font-size="14" fill="#fff">Cart Summary</text>
+  <line x1="415" y1="135" x2="515" y2="135" stroke="#444"/>
+  <rect x="415" y="150" width="80" height="6" rx="3" fill="#888"/>
+  <rect x="415" y="165" width="60" height="6" rx="3" fill="#888"/>
+  <rect x="415" y="180" width="90" height="6" rx="3" fill="#888"/>
+  <rect x="415" y="235" width="100" height="30" rx="6" fill="#ff3b30"/>
+  <text x="465" y="255" font-family="sans-serif" font-weight="bold" font-size="12" fill="#fff" text-anchor="middle">Checkout</text>
+</svg>

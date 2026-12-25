@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <rect width="500" height="500" rx="20" fill="#0d0d0d"/>
+  
+  <g transform="translate(50, 20)">
+    <!-- Body/Neck -->
+    <path d="M 100 450 L 300 450 L 270 340 L 130 340 Z" fill="#181818"/>
+    <path d="M 140 340 L 260 340 L 250 250 L 150 250 Z" fill="#242424"/>
+    
+    <!-- Head Outline -->
+    <path d="M 120 180 C 120 70, 280 70, 280 180 C 280 270, 250 300, 200 300 C 150 300, 120 270, 120 180 Z" fill="#2d2d2d"/>
+    
+    <!-- Hair -->
+    <path d="M 100 160 C 90 60, 170 10, 200 10 C 260 10, 310 60, 300 160 C 280 90, 240 60, 200 60 C 160 60, 120 90, 100 160 Z" fill="#0a0a0a"/>
+    
+    <!-- Visor with "SKILLS" text -->
+    <rect x="110" y="150" width="180" height="55" rx="12" fill="#e5e5e5" stroke="#ffffff" stroke-width="4"/>
+    <text x="200" y="188" font-family="Impact, Arial Black, sans-serif" font-weight="900" font-size="34" fill="#000000" text-anchor="middle" letter-spacing="4">SKILLS</text>
+  </g>
+</svg>

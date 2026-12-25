@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 350" width="100%" height="100%">
+  <rect width="600" height="350" rx="16" fill="#18131d"/>
+  
+  <!-- Image Editor Canvas UI -->
+  <rect x="50" y="30" width="500" height="290" rx="14" fill="#241b2c" stroke="#483259" stroke-width="2"/>
+  
+  <!-- Top Toolbar -->
+  <rect x="50" y="30" width="500" height="40" rx="14" fill="#31233d"/>
+  <circle cx="80" cy="50" r="5" fill="#ff5f56"/>
+  <circle cx="98" cy="50" r="5" fill="#ffbd2e"/>
+  <circle cx="116" cy="50" r="5" fill="#27c93f"/>
+  <text x="300" y="55" font-family="sans-serif" font-weight="bold" font-size="13" fill="#dfcbe8" text-anchor="middle">Android Photoshop Editor - Color Grading</text>
+  
+  <!-- Left Tool Palette -->
+  <rect x="65" y="85" width="40" height="220" rx="8" fill="#1d1524"/>
+  <circle cx="85" cy="110" r="10" fill="#bf5af2"/>
+  <rect x="75" y="135" width="20" height="20" rx="4" fill="#483259"/>
+  <rect x="75" y="170" width="20" height="20" rx="4" fill="#483259"/>
+  <rect x="75" y="205" width="20" height="20" rx="4" fill="#483259"/>
+  
+  <!-- Central Photo Editing Workspace -->
+  <rect x="120" y="85" width="280" height="220" rx="8" fill="#140e19"/>
+  <path d="M 140 270 Q 220 160 300 240 Q 340 200 380 270 Z" fill="#9d4edd" opacity="0.6"/>
+  <circle cx="340" cy="130" r="25" fill="#ffd166"/>
+  
+  <!-- Right Color Grading Controls -->
+  <rect x="415" y="85" width="120" height="220" rx="8" fill="#1d1524"/>
+  <text x="430" y="110" font-family="sans-serif" font-size="11" font-weight="bold" fill="#ab92b6">COLOR TUNER</text>
+
+  <!-- Sliders -->
+  <text x="430" y="135" font-family="sans-serif" font-size="9" fill="#888">Saturation</text>
+  <line x1="430" y1="145" x2="520" y2="145" stroke="#483259" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="490" cy="145" r="6" fill="#bf5af2"/>
+  
+  <text x="430" y="175" font-family="sans-serif" font-size="9" fill="#888">Contrast</text>
+  <line x1="430" y1="185" x2="520" y2="185" stroke="#483259" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="460" cy="185" r="6" fill="#bf5af2"/>
+  
+  <text x="430" y="215" font-family="sans-serif" font-size="9" fill="#888">Highlights</text>
+  <line x1="430" y1="225" x2="520" y2="225" stroke="#483259" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="505" cy="225" r="6" fill="#bf5af2"/>
+</svg>
