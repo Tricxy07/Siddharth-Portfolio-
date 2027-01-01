@@ -63,7 +63,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const q = query.toLowerCase();
 
     if (q.includes('skill') || q.includes('technology') || q.includes('language')) {
-      return "Siddharth is proficient in Java, Kotlin, Dart, C/C++, PHP, JavaScript, Python, and SQL! He works extensively with Flutter, Android Studio, React, Angular, and MySQL.";
+      return "Siddharth focuses on Machine Learning & Data Science: regression, classification, clustering, model evaluation, statistics and data preprocessing, using Python, NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn and TensorFlow. He also knows SQL, Java, Dart, C/C++, PHP and JavaScript.";
     } else if (q.includes('project') || q.includes('build') || q.includes('work')) {
       return "Siddharth has built several notable projects including an E-Commerce Website (PHP & MySQL), an AI Fitness & Meal Recommender App (Flutter & Dart), and an Android Photoshop Image Editor with custom color grading (Java).";
     } else if (q.includes('education') || q.includes('college') || q.includes('degree') || q.includes('study')) {
@@ -75,7 +75,7 @@ document.addEventListener('DOMContentLoaded', () => {
     } else if (q.includes('hi') || q.includes('hello') || q.includes('hey')) {
       return "Hello! I am Siddharth's AI Assistant. Ask me anything about Siddharth's projects, technical skills, background, or contact details!";
     } else {
-      return "Thanks for asking! Siddharth is a passionate Software Developer with strong expertise in Android, Flutter, Web Development, and Data Science. Feel free to download his resume or drop a message via the contact form!";
+      return "Thanks for asking! Siddharth is a passionate Software Developer now focused on Machine Learning & Data Science. Feel free to download his resume or drop a message via the contact form!";
     }
   }
 });
