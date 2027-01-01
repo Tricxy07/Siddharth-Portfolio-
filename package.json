@@ -1,0 +1,9 @@
+{
+  "name": "siddharth-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Siddharth Divekar - Personal Portfolio Website",
+  "scripts": {
+    "start": "npx --yes serve -l 8080"
+  }
+}
