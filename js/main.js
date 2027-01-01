@@ -7,7 +7,6 @@ document.addEventListener('DOMContentLoaded', () => {
   initSmoothScroll();
   initStatsCounter();
   initContactForm();
-  initProjectModals();
 });
 
 /* ==========================================================================
@@ -23,7 +22,7 @@ function initThemeToggle() {
     themeBtn.addEventListener('click', () => {
       const currentTheme = document.documentElement.getAttribute('data-theme');
       const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
-      
+
       document.documentElement.setAttribute('data-theme', newTheme);
       localStorage.setItem('theme', newTheme);
     });
@@ -105,40 +104,65 @@ function initContactForm() {
   const toast = document.getElementById('toast-msg');
 
   if (form) {
-    form.addEventListener('submit', (e) => {
+    form.addEventListener('submit', async (e) => {
       e.preventDefault();
 
       const name = document.getElementById('form-name').value.trim();
       const email = document.getElementById('form-email').value.trim();
+      const subject = document.getElementById('form-subject').value.trim();
+      const message = document.getElementById('form-message').value.trim();
+      const submitBtn = form.querySelector('.btn-submit');
 
-      if (!name || !email) {
-        alert('Please fill out your name and email address.');
+      if (!name || !email || !subject || !message) {
+        alert('Please fill out all fields.');
         return;
       }
 
-      // Show success toast
-      if (toast) {
-        toast.classList.add('show');
-        setTimeout(() => {
-          toast.classList.remove('show');
-        }, 4000);
-      }
+      const originalBtnHtml = submitBtn.innerHTML;
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = 'Sending...';
 
-      form.reset();
+      try {
+        const response = await fetch('https://formsubmit.co/ajax/siddharthdivekar03@gmail.com', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json'
+          },
+          body: JSON.stringify({
+            name: name,
+            email: email,
+            _replyto: email,
+            _subject: subject,
+            message: message
+          })
+        });
+
+        if (!response.ok) {
+          throw new Error('Form submission failed');
+        }
+
+        if (toast) {
+          toast.classList.add('show');
+          setTimeout(() => {
+            toast.classList.remove('show');
+          }, 4000);
+        }
+
+        form.reset();
+      } catch (err) {
+        const gmailUrl = new URL('https://mail.google.com/mail/');
+        gmailUrl.searchParams.set('view', 'cm');
+        gmailUrl.searchParams.set('fs', '1');
+        gmailUrl.searchParams.set('to', 'siddharthdivekar03@gmail.com');
+        gmailUrl.searchParams.set('su', subject);
+        gmailUrl.searchParams.set('body', `From: ${name} (${email})\n\n${message}`);
+        window.open(gmailUrl.toString(), '_blank', 'noopener,noreferrer');
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = originalBtnHtml;
+      }
     });
   }
 }
 
-/* ==========================================================================
-   PROJECT MODALS (SIMULATED VIEW)
-   ========================================================================== */
-function initProjectModals() {
-  const projectLinks = document.querySelectorAll('.project-link');
-  projectLinks.forEach(link => {
-    link.addEventListener('click', (e) => {
-      e.preventDefault();
-      const projectTitle = link.closest('.project-card').querySelector('.project-title').textContent;
-      alert(`Opening Repository / Live Preview for "${projectTitle}"...`);
-    });
-  });
-}
